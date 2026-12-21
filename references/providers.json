@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "policy": "free-only-sequential",
+  "providers": [
+    {
+      "id": "supadata",
+      "priority": 1,
+      "transport": "streamable-http",
+      "url": "https://api.supadata.ai/mcp",
+      "auth": "oauth",
+      "normalizer": "supadata",
+      "free_only": true,
+      "caption_language": "en",
+      "native_only": true
+    },
+    {
+      "id": "transcriptapi-org",
+      "priority": 2,
+      "transport": "streamable-http",
+      "url": "https://mcp.transcriptapi.org/mcp",
+      "auth": "api_key",
+      "normalizer": "transcriptapi-org",
+      "free_only": true,
+      "caption_language": "en",
+      "native_only": true
+    },
+    {
+      "id": "apify",
+      "priority": 3,
+      "transport": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=fetch-actor-details,call-actor,storage",
+      "auth": "oauth",
+      "normalizer": "apify",
+      "free_only": true,
+      "caption_language": "en",
+      "native_only": true
+    },
+    {
+      "id": "transcriptapi-com",
+      "priority": 4,
+      "transport": "streamable-http",
+      "url": "https://transcriptapi.com/mcp",
+      "auth": "oauth",
+      "normalizer": "transcriptapi-com",
+      "free_only": true,
+      "caption_language": "en",
+      "native_only": true
+    },
+    {
+      "id": "transcriptapi-io",
+      "priority": 5,
+      "transport": "streamable-http",
+      "url": "https://api.transcriptapi.io/mcp",
+      "auth": "api_key",
+      "normalizer": "transcriptapi-io",
+      "free_only": true,
+      "caption_language": "en",
+      "native_only": true
+    }
+  ]
+}

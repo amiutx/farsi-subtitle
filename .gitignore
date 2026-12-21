@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+settings.json
+config.local.json
+*.local.json
+*.srt
+*.zip
+jobdir/
+jobs/
+.DS_Store

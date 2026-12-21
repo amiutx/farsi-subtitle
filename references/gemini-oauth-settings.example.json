@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "supadata": {
+      "httpUrl": "https://api.supadata.ai/mcp",
+      "trust": false
+    },
+    "apify": {
+      "httpUrl": "https://mcp.apify.com/?tools=fetch-actor-details,call-actor,storage",
+      "trust": false
+    },
+    "transcriptapi-com": {
+      "httpUrl": "https://transcriptapi.com/mcp",
+      "trust": false
+    }
+  }
+}
