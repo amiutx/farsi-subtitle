@@ -10,7 +10,7 @@ VERSION = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
 def build(output):
     target = Path(output) if output else ROOT / "dist" / f"farsi-subtitle-skill-v{VERSION}.zip"
     target.parent.mkdir(parents=True, exist_ok=True)
-    files = [ROOT / "SKILL.md", ROOT / "INSTALL_PROMPT.md"]
+    files = [ROOT / "SKILL.md"]
     for folder in ("references", "scripts"):
         files.extend(p for p in (ROOT / folder).rglob("*")
                      if p.is_file() and not p.is_symlink()
@@ -22,8 +22,6 @@ def build(output):
         for path in sorted(set(files)):
             if path == ROOT / "SKILL.md":
                 arcname = "farsi-subtitle/SKILL.md"
-            elif path == ROOT / "INSTALL_PROMPT.md":
-                arcname = "farsi-subtitle/INSTALL_PROMPT.md"
             else:
                 arcname = "farsi-subtitle/" + path.relative_to(ROOT).as_posix()
             if path.suffix == ".py":
