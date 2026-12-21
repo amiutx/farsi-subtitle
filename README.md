@@ -38,8 +38,6 @@ https://github.com/amiutx/farsi-subtitle
 پس از نصب، هر بار لینک ویدیو یا فایل زیرنویس ارسال کردم، طبق مهارت Farsi Subtitle آن را به فارسی روان و دقیق ترجمه کن و فقط فایل SRT نهایی و قابل دانلود را تحویل بده.
 ```
 
-[نسخهٔ مستقل پرامپت نصب](INSTALL_PROMPT.md)
-
 ## ساخت بستهٔ قابل‌حمل
 
 از ریشهٔ مخزن اجرا کنید:
@@ -64,7 +62,6 @@ python tools/build_skill.py
 ## ساختار
 
 - [فایل اصلی مهارت](SKILL.md)
-- [پرامپت عمومی نصب](INSTALL_PROMPT.md)
 - [فرایند پردازش](references/pipeline.md)
 - [قواعد استخراج و اتصال سرویس‌ها](references/provider-routing.md)
 - [تنظیم نمایش متن دوجهته](references/bidi.md)
