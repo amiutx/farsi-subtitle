@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Farsi Subtitle"
+  },
+  "description": "Automatic English YouTube caption retrieval with free-tier provider fallback, technical Persian translation, and timing-validated SRT export.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Education & Research",
+        "composerIcon": "./assets/icon.svg",
+        "defaultPrompt": "این لینک یوتیوب را به فایل زیرنویس فارسی SRT تبدیل کن.",
+        "developerName": "Farsi Subtitle",
+        "displayName": "Farsi Subtitle",
+        "logo": "./assets/icon.svg",
+        "longDescription": "لینک ویدیو یا فایل زیرنویس انگلیسی را بدهید. پلاگین ابتدا سرویس‌های متصل دارای اعتبار رایگان را امتحان می‌کند و در صورت محدودیت اعتبار یا خطای موقت به منبع بعدی می‌رود. زیرنویس به فارسی روان و دقیق ترجمه و پس از بررسی زمان‌بندی به صورت SRT تحویل داده می‌شود. حساب سرویس‌ها باید یک‌بار متصل شوند؛ خرید یا تمدید پولی خودکار انجام نمی‌شود.",
+        "shortDescription": "ترجمه هوشمند زیرنویس فارسی"
+      }
+    }
+  },
+  "name": "farsi-subtitle",
+  "version": "0.5.0"
+}

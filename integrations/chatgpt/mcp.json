@@ -1,0 +1,68 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "supadata": {
+      "type": "streamable-http",
+      "url": "https://api.supadata.ai/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth"
+          }
+        }
+      }
+    },
+    "transcriptapi-org": {
+      "type": "streamable-http",
+      "url": "https://mcp.transcriptapi.org/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "api_key",
+            "headerScheme": "bearer"
+          }
+        }
+      }
+    },
+    "apify": {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=fetch-actor-details,call-actor,storage",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth"
+          }
+        }
+      }
+    },
+    "transcriptapi-com": {
+      "type": "streamable-http",
+      "url": "https://transcriptapi.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "defaultScopes": [
+              "mcp:access"
+            ]
+          }
+        }
+      }
+    },
+    "transcriptapi-io": {
+      "type": "streamable-http",
+      "url": "https://api.transcriptapi.io/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "api_key",
+            "headerScheme": "bearer"
+          }
+        }
+      }
+    }
+  }
+}
