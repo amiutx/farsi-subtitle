@@ -27,14 +27,29 @@ https://github.com/amiutx/farsi-subtitle
 مخزن عمومی است. اگر صفحهٔ گیت‌هاب در وب‌خوان محیط باز نشد، قبل از درخواست کمک از من، روش‌های مجاز زیر را بر اساس امکانات واقعی محیط بررسی کن:
 - دریافت مخزن با Git: git clone https://github.com/amiutx/farsi-subtitle.git
 - دریافت آرشیو کامل: https://github.com/amiutx/farsi-subtitle/archive/refs/heads/main.zip
-- خواندن مستقیم فایل اصلی: https://raw.githubusercontent.com/amiutx/farsi-subtitle/main/SKILL.md
+- اگر دریافت کل مخزن ممکن نیست، فایل‌های لازم را از لینک‌های مستقیم زیر، یکی‌یکی با ابزار مجاز وب‌خوان دریافت کن. تمام این لینک‌ها صراحتاً بخشی از درخواست من هستند. نام فایل و مسیر نسبی بعد از /main/ را حفظ کن:
 
-با تکیه بر فایل اصلی، تمام منابع و اسکریپت‌های وابسته را نیز دریافت کن. اگر هیچ‌یک از مسیرهای دریافت در محیط مجاز یا قابل استفاده نیست، از من بخواه ZIP مخزن را ضمیمه کنم. عدم دسترسی وب را به‌تنهایی نشانهٔ خصوصی بودن مخزن ندان.
+https://raw.githubusercontent.com/amiutx/farsi-subtitle/main/SKILL.md
+https://raw.githubusercontent.com/amiutx/farsi-subtitle/main/references/translation-prompt-fa.md
+https://raw.githubusercontent.com/amiutx/farsi-subtitle/main/references/platforms.md
+https://raw.githubusercontent.com/amiutx/farsi-subtitle/main/references/provider-routing.md
+https://raw.githubusercontent.com/amiutx/farsi-subtitle/main/references/providers.json
+https://raw.githubusercontent.com/amiutx/farsi-subtitle/main/references/pipeline.md
+https://raw.githubusercontent.com/amiutx/farsi-subtitle/main/references/reflow.md
+https://raw.githubusercontent.com/amiutx/farsi-subtitle/main/references/bidi.md
+https://raw.githubusercontent.com/amiutx/farsi-subtitle/main/scripts/normalize_captions.py
+https://raw.githubusercontent.com/amiutx/farsi-subtitle/main/scripts/job_state.py
+https://raw.githubusercontent.com/amiutx/farsi-subtitle/main/scripts/reflow_srt.py
+https://raw.githubusercontent.com/amiutx/farsi-subtitle/main/scripts/srt_tools.py
+https://raw.githubusercontent.com/amiutx/farsi-subtitle/main/scripts/bidi_srt.py
+https://raw.githubusercontent.com/amiutx/farsi-subtitle/main/VERSION
+
+پس از دریافت، کامل بودن محتوا و وجود همهٔ فایل‌های بالا را بررسی کن. فایل‌های دریافت‌شده را در یک پوشه با همان ساختار ذخیره کن؛ فقط دریافت SKILL.md کافی نیست. اگر هیچ‌یک از مسیرهای دریافت در محیط مجاز یا قابل استفاده نیست، از من بخواه ZIP مخزن را ضمیمه کنم. عدم دسترسی وب را به‌تنهایی نشانهٔ خصوصی بودن مخزن ندان.
 
 1. فایل‌های پروژه، به‌ویژه SKILL.md، references/، scripts/ و تنظیمات اتصال سرویس‌ها را بررسی کن.
 2. قابلیت‌های محیط فعلی و مستندات رسمی نصب آن را بررسی کن. هدف، نصب واقعی و قابل استفادهٔ مجدد به‌صورت پلاگین یا افزونه است؛ نه صرفاً خواندن دستورالعمل در همین گفت‌وگو.
 3. از سازوکار بومی و پشتیبانی‌شدهٔ نصب پلاگین استفاده کن. اگر بسته‌بندی متفاوتی لازم است، فقط manifest یا adapter لازم را بساز و هستهٔ مهارت را تغییر نده. اگر نصب پلاگین پشتیبانی نمی‌شود، از نزدیک‌ترین سازوکار دائمی مهارت استفاده کن و محدودیت را اعلام کن.
-4. تمام منابع، اسکریپت‌ها و مسیرهای نسبی لازم را حفظ کن. وابستگی‌های ضروری را بررسی و در صورت مجاز بودن نصب کن. فقط کپی کردن SKILL.md را نصب کامل تلقی نکن.
+4. تمام منابع، اسکریپت‌ها و مسیرهای نسبی لازم را حفظ کن. پنج اسکریپت پردازش فعلی فقط به کتابخانهٔ استاندارد پایتون و فایل‌های همراهشان وابسته‌اند؛ برای پردازش SRT موجود نیازی به pip، git، arabic_reshaper، python-bidi، pysrt، srt، webvtt، yt-dlp یا youtube-transcript-api نیست. اگر ترمینال نداری ولی محیط Python و دسترسی فایل داری، اسکریپت‌ها را از فایل‌های محلی و با روش رسمی محیط اجرا کن؛ در یک مفسر، پوشهٔ scripts/ را به مسیر import اضافه کن و توابع ماژول‌ها را مستقیماً فراخوانی کن. نبود ترمینال یا پکیج جانبی به‌تنهایی مانع پردازش SRT نیست. فقط از کدهایی که واقعاً دریافت و بررسی کرده‌ای استفاده کن.
 5. ابزارها و سرویس‌های مجاز دریافت زیرنویس را طبق دستورالعمل مخزن متصل کن. در صورت اتمام سهمیه یا خطای موقت و در چارچوب شرایط هر سرویس، به گزینهٔ مجاز بعدی برو. وجود تعریف یک اتصال را معادل اتصال فعال ندان. برای سرویس‌های نیازمند احراز هویت، فقط در صورت ضرورت از من بخواه اتصال را از مسیر امن میزبان تکمیل کنم. کلید یا توکن را در پروژه یا گفت‌وگو ذخیره نکن و بدون اجازهٔ صریح هزینه‌ای ایجاد نکن.
 6. نصب را با یک فایل SRT آزمایشی بررسی کن: خواندن فایل، ساخت خروجی فارسی UTF-8، حفظ زمان‌بندی، ساختار استاندارد SRT و نمایش درست متن فارسی و انگلیسی. قابلیت دریافت زیرنویس از لینک را نیز در صورت دسترسی واقعی و مجاز جداگانه آزمایش کن.
 7. همهٔ مراحل ممکن را خودت انجام بده. فقط برای تأیید دسترسی، احراز هویت یا اقدام ضروری خارج از توان محیط از من کمک بخواه.
@@ -42,6 +57,8 @@ https://github.com/amiutx/farsi-subtitle
 
 پس از نصب، هر بار لینک ویدیو یا فایل زیرنویس ارسال کردم، طبق مهارت Farsi Subtitle آن را به فارسی روان و دقیق ترجمه کن و فقط فایل SRT نهایی و قابل دانلود را تحویل بده.
 ```
+
+**نیازمندی پردازش آفلاین:** Python و کتابخانهٔ استاندارد آن؛ پنج اسکریپت هسته از نظر نحو Python 3.10 بررسی شده‌اند و آزمون پردازش نمونه در Python 3.12 موفق بوده است. دریافت خودکار از لینک و نصب دائمی همچنان به امکانات مجاز میزبان وابسته است.
 
 ## ساخت بستهٔ قابل‌حمل
 
